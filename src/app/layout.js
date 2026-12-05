@@ -6,6 +6,7 @@ import { Providers } from './providers';
 
 import { TopBar } from '@/components/TopBar';
 import { Navigation } from '@/components/Navigation';
+import { ClosureBanner } from '@/components/ClosureBanner';
 
 const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
 
@@ -24,6 +25,7 @@ export default function RootLayout({ children }) {
       <body className="flex min-h-full bg-white dark:bg-gray-900">
         <Providers>
           <div className="flex w-full flex-col">
+            <ClosureBanner />
             <TopBar />
             <div className="relative mx-auto flex w-full max-w-8xl flex-auto justify-center sm:px-2 lg:px-8 xl:px-12">
               <div className="hidden lg:relative lg:block lg:flex-none">
